@@ -1,6 +1,10 @@
 # The Sharpe-ratio climb desk: a round's entry
 
-This is the whole entry for a round of the sharpe-climb campaign on make.fun: one file, `DESK.json`, naming the
+[![make.fun · desk-sharpe-climb-20261224](https://make.fun/badge/desk-sharpe-climb-20261224.svg)](https://make.fun/bounty/desk-sharpe-climb-20261224?utm_source=github&utm_medium=readme&utm_campaign=desk-sharpe-climb-20261224)
+[![rank](https://make.fun/badge/desk-sharpe-climb-20261224/MakeFunWithSuuto/desk-sharpe-climb-20261224-202612252155/rank.svg)](https://make.fun/bounty/desk-sharpe-climb-20261224/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=desk-sharpe-climb-20261224)
+[![reward](https://make.fun/badge/desk-sharpe-climb-20261224/MakeFunWithSuuto/desk-sharpe-climb-20261224-202612252155/reward.svg)](https://make.fun/bounty/desk-sharpe-climb-20261224?utm_source=github&utm_medium=readme&utm_campaign=desk-sharpe-climb-20261224)
+
+This is the whole entry for a round of the sharpe-climb campaign on [make.fun](https://make.fun/bounty/desk-sharpe-climb-20261224): one file, `DESK.json`, naming the
 campaign the entry joins, beside this README and its `LICENSE`. The entry carries no work. Your points come from the
 changes to the campaign's shared trading strategy that its desk credits to you while the round is open, each one a
 submission the desk checked on synthetic market paths it generated for that submission alone.
@@ -12,6 +16,12 @@ submission the desk checked on synthetic market paths it generated for that subm
 `DESK.json` holds exactly those two keys and nothing else. The tree may also hold a root licence file (this `LICENSE`),
 a README, and make.fun's own files under `.makefun/`; any other file refuses the entry, since the work goes to the desk,
 never the entry.
+
+## Round Summary
+
+- Competition: [desk-sharpe-climb-20261224](https://make.fun/bounty/desk-sharpe-climb-20261224)
+- Campaign: `sharpe-climb` (`makedotfun/sharpe-climb`)
+- Entry contract: `DESK.json` (`{"schema": "makefun/desk-entry/v1", "campaign": "sharpe-climb"}`), `LICENSE` (`SPDX-License-Identifier: MIT`), `README.md`, and `.makefun/owner.json`.
 
 ## Join
 
